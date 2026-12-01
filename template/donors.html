@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <script src="theme.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="فرم ارتباط و ثبت اطلاعات داوطلبان حمایت از دبیرستان دهخدا">
+  <title>خیرین مدرسه | دبیرستان دهخدا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="donors.css">
+</head>
+<body class="donors-page">
+  <div class="donors-topbar"><a class="donors-back" href="index.html">← بازگشت به صفحه اصلی</a><span>دبیرستان دوره دوم دهخدا</span></div>
+  <main class="donors-main">
+    <header class="donors-hero">
+      <span class="donors-kicker">DEKHODA • COMMUNITY SUPPORT</span>
+      <div class="donors-emblem" aria-hidden="true">♡</div>
+      <h1>همراهان و خیرین مدرسه</h1>
+      <p>اگر مایل هستید در مسیر آموزش و رشد دانش‌آموزان همراه مدرسه باشید، لطفاً اطلاعات تماس و زمینه همکاری خود را ثبت کنید.</p>
+      <div class="donors-points"><span>✦ مشارکت داوطلبانه</span><span>✦ ارتباط مستقیم با مدرسه</span><span>✦ حفظ محرمانگی اطلاعات</span></div>
+    </header>
+    <section class="donors-layout">
+      <aside class="donors-aside">
+        <span class="donors-aside-icon">✧</span>
+        <h2>هر همراهی، ارزشمند است</h2>
+        <p>حمایت می‌تواند مالی یا غیرمالی باشد؛ مانند تهیه تجهیزات آموزشی، کمک به بهبود فضای مدرسه یا ارائه خدمات تخصصی.</p>
+        <div class="donors-quote">«با هم، فرصت‌های بیشتری برای یادگیری می‌سازیم.»</div>
+      </aside>
+      <section class="donors-form-card">
+        <div class="donors-form-heading"><span>فرم ارتباط</span><h2>ثبت مشخصات خیر</h2><p>فیلدهای ستاره‌دار الزامی هستند.</p></div>
+        <form id="donorForm" novalidate>
+          <div class="donors-fields">
+            <label>نام و نام خانوادگی <b>*</b><input name="name" type="text" maxlength="80" autocomplete="name" required placeholder="نام کامل شما"></label>
+            <label>شماره تلفن همراه <b>*</b><input name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="16" required placeholder="مثلاً 09123456789"></label>
+            <label>زمینه همکاری <b>*</b><select name="supportType" required><option value="">انتخاب کنید</option><option>حمایت مالی</option><option>تجهیزات و امکانات آموزشی</option><option>عمرانی و بهسازی مدرسه</option><option>ارائه خدمات تخصصی</option><option>سایر موارد</option></select></label>
+            <label>میزان یا توضیح حمایت <span>(اختیاری)</span><input name="amount" type="text" maxlength="100" placeholder="در صورت تمایل توضیح دهید"></label>
+            <label class="donors-full">توضیحات تکمیلی <span>(اختیاری)</span><textarea name="message" rows="4" maxlength="1000" placeholder="زمان مناسب تماس یا توضیحات دیگر..."></textarea></label>
+          </div>
+          <label class="donors-consent"><input type="checkbox" name="consent" required><span>با ارسال این فرم موافقم اطلاعات واردشده فقط برای پیگیری درخواست همکاری و تماس مدرسه استفاده شود. <b>*</b></span></label>
+          <button class="donors-submit" id="donorSubmit" type="submit"><span>ارسال مشخصات</span><b>←</b></button>
+          <p class="donors-status" id="donorStatus" role="status" aria-live="polite"></p>
+          <p class="donors-privacy">لطفاً اطلاعات بانکی، رمز یا کدهای تأیید را در این فرم وارد نکنید. ارسال فرم به معنی تعهد مالی نیست.</p>
+        </form>
+      </section>
+    </section>
+  </main>
+  <footer class="donors-footer">دبیرستان دهخدا <span>•</span> مسیر دانش، تلاش و موفقیت</footer>
+  <script src="donors.js"></script>
+</body>
+</html>

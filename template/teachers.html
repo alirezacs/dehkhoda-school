@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+  <script src="theme.js"></script>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="theme-color" content="#071426">
+        <title>کادر آموزشی | دبیرستان دهخدا</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="directory.css">
+    </head>
+    <body class="directory-page" id="body-teacher">
+        <div class="directory-topbar">
+        <a class="directory-back" href="index.html">← بازگشت به صفحه اصلی</a>
+        <span>دبیرستان دوره دوم دهخدا</span></div>
+        <main class="directory-main container" id="main-teacher">
+            <header class="directory-heading" id="header-teacher">
+                <span class="section-label" id="span-teacher">FACULTY DIRECTORY</span>
+                <h1>معرفی کادر آموزشی</h1>
+                <p>رشته تحصیلی را انتخاب کن تا فهرست دبیران و اطلاعات آموزشی آن رشته نمایش داده شود.</p>
+            </header>
+            <section class="directory-track-grid" aria-label="انتخاب رشته">
+                <a class="directory-track" href="?major=math"><span>01 / MATH</span><b>∑</b><strong>ریاضی و فیزیک</strong><small>دبیران و درس‌های تخصصی</small><i>مشاهده دبیران ←</i></a>
+                <a class="directory-track" href="?major=experimental"><span>02 / SCIENCE</span><b>⚛</b><strong>علوم تجربی</strong><small>دبیران و درس‌های تخصصی</small><i>مشاهده دبیران ←</i></a>
+                <a class="directory-track" href="?major=humanities"><span>03 / HUMANITIES</span><b>文</b><strong>علوم انسانی</strong><small>دبیران و درس‌های تخصصی</small><i>مشاهده دبیران ←</i></a>
+            </section>
+            <section class="directory-results" id="teacherResults" hidden aria-live="polite"><div class="directory-results-head"><div><span class="section-label">OUR TEACHERS</span>
+                <h2 id="teacherTitle">دبیران رشته</h2>
+                <p>تصویر، نام، درس و توضیحات هر دبیر در کارت جداگانه نمایش داده می‌شود.</p></div>
+                <a class="directory-change" href="teachers.html">تغییر رشته</a>
+                </div>
+                <details class="teacher-admin" id="teacherAdmin" hidden>
+                    <summary>＋ مدیریت دبیران (افزودن، ویرایش، تصویر)</summary>
+                    <form id="teacherForm" class="teacher-form">
+                        <label for="tName">نام و نام خانوادگی</label>
+                        <input id="tName" type="text" maxlength="60" required>
+                        <label for="tSubject">درس</label>
+                        <input id="tSubject" type="text" maxlength="60" list="subjectList" required>
+                        <datalist id="subjectList"></datalist>
+                        <label for="tBio">سابقه و توضیحات</label>
+                        <textarea id="tBio" rows="3" maxlength="400"></textarea>
+                        <label for="tPhoto">تصویر دبیر</label>
+                        <input id="tPhoto" type="file" accept="image/*">
+                        <small id="teacherPhotoHint">تصویر اختیاری است و خودکار کوچک می‌شود.</small>
+                        <div class="teacher-form-actions">
+                            <button type="submit" id="teacherSubmit">افزودن دبیر</button>
+                            <button type="button" id="teacherCancel" hidden>انصراف</button>
+                            <button type="button" id="teacherPublish">انتشار برای همه</button>
+                            <button type="button" id="teacherExport">دریافت پشتیبان</button>
+                            <label class="file-btn">بازیابی پشتیبان<input id="teacherImport" type="file" accept="application/json" hidden></label>
+                        </div>
+                        <p class="teacher-save-note">هر تغییر فوراً در همین مرورگر ذخیره می‌شود. برای اینکه دانش‌آموزان و بازدیدکنندگان هم ببینند، روی «انتشار برای همه» بزنید و فایل site-data.js که دانلود می‌شود را جایگزین فایل هم‌نام در پوشه‌ی سایت کنید.</p>
+                        <p class="teacher-save-note" id="teacherPublishHelp" hidden>✓ فایل site-data.js دانلود شد. آن را جایگزین site-data.js در پوشه‌ی سایت (یا روی هاست) کنید.</p>
+                    </form>
+                </details>
+                <div class="teacher-card-grid" id="teacherCards"></div>
+            </section>
+        </main>
+        <footer class="directory-footer">دبیرستان دهخدا <span>•</span> مسیر دانش، تلاش و موفقیت</footer>
+        <script src="site-data.js"></script><script src="school-data.js"></script><script src="teachers-data.js"></script><script src="teachers.js"></script>
+    </body>
+</html>
